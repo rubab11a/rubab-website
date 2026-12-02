@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#080707">
+  <title>Rubab's Little Universe</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <section class="screen gate-screen active" id="lockScreen" aria-labelledby="gateTitle">
+      <div class="gate-card">
+        <div class="star-mark" aria-hidden="true">✦</div>
+        <p class="eyebrow">MY LITTLE UNIVERSE</p>
+        <h1 id="gateTitle">A quiet space<br><em>for myself</em></h1>
+        <p class="intro">Little moments, big dreams, and everything in between.</p>
+        <form id="unlockForm">
+          <label for="password">Enter your password</label>
+          <div class="password-field">
+            <input id="password" type="password" placeholder="Password" autocomplete="off" required>
+            <button class="show-password" id="togglePassword" type="button" aria-label="Show password">Show</button>
+          </div>
+          <p class="error" id="error" role="status"></p>
+          <button class="button primary-button" type="submit">Enter my space</button>
+        </form>
+        <p class="tiny-note">A little space, just for me ✧</p>
+      </div>
+    </section>
+
+    <section class="screen universe-screen" id="universeScreen" aria-labelledby="universeTitle" hidden>
+      <div class="portrait-stage" id="portraitStage">
+        <img id="portrait" src="rubab-photo.webp" alt="Portrait of Rubab">
+        <canvas id="particleCanvas" aria-hidden="true"></canvas>
+      </div>
+      <div class="portrait-caption" id="universeTitle">
+        <p>My universe is made of little joys,<br>big dreams, and all that I am becoming.</p>
+        <span>Rubab</span>
+      </div>
+      <p class="hint">Move your mouse or touch the stars ✧</p>
+      <div class="actions">
+        <button class="button" id="replayBtn" type="button">Replay</button>
+        <button class="button primary-button" id="noteBtn" type="button">A little note for me</button>
+      </div>
+    </section>
+
+    <section class="screen note-screen" id="noteScreen" aria-labelledby="noteTitle" hidden>
+      <button class="back-button" id="backBtn" type="button">← Back to my universe</button>
+      <article class="note-card">
+        <p class="eyebrow">A NOTE TO MYSELF</p>
+        <h2 id="noteTitle">Dear Rubab,</h2>
+        <p>Keep making room for the things that make you feel like yourself.</p>
+        <p>Be proud of how far you have come, and take your time with all that is still ahead. Your dreams are worth being patient for.</p>
+        <p>Keep learning, keep creating, and remember to notice the small, lovely moments along the way.</p>
+        <p class="signoff">With kindness,<br><em>Me, to myself</em></p>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
